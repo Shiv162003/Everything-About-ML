@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/Shiv162003/Everything_about_ml-?style=flat&color=yellow" alt="GitHub stars">
-  <img src="https://img.shields.io/badge/notebooks-15-blue" alt="15 notebooks">
+  <img src="https://img.shields.io/badge/notebooks-14-blue" alt="14 notebooks">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/pandas-data-150458?logo=pandas&logoColor=white" alt="pandas">
   <img src="https://img.shields.io/badge/scikit--learn-models-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
