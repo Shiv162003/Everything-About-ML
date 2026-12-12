@@ -1,55 +1,78 @@
-<h1 align="center">Everything about ML</h1>
-
 <p align="center">
-  A practical, step-by-step guide to the machine learning life cycle, from the business question to choosing and evaluating a model.<br>
-  Short explanations, ready-to-copy Python snippets, and one notebook per topic.
+  <img src="docs/images/banner.png" alt="Everything about ML" width="100%">
 </p>
 
 <p align="center">
+  <b>A practical, plain-English guide to the machine learning life cycle.</b><br>
+  One notebook per topic. Short explanations first, then code you can copy into your own project.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/Shiv162003/Everything_about_ml-?style=flat&color=yellow" alt="GitHub stars">
+  <img src="https://img.shields.io/badge/notebooks-15-blue" alt="15 notebooks">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/pandas-data-150458?logo=pandas&logoColor=white" alt="pandas">
   <img src="https://img.shields.io/badge/scikit--learn-models-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Jupyter-notebooks-F37626?logo=jupyter&logoColor=white" alt="Jupyter">
 </p>
 
+<p align="center">
+  <a href="#the-life-cycle">The life cycle</a> ·
+  <a href="#which-model-should-i-use">Which model?</a> ·
+  <a href="#all-notebooks">All notebooks</a> ·
+  <a href="#get-started">Get started</a> ·
+  <a href="#whats-next">What's next</a>
+</p>
+
 ---
 
-## Who this is for
+## Why this repo
 
-Anyone starting out in data science who wants one place that answers "what do I do next, and which code do I use?" Each notebook explains a topic in plain words, then gives code you can copy into your own project.
+Most tutorials teach one algorithm at a time. Real projects start long before the model and go on long after it. This repo follows a project from the first conversation with a stakeholder to choosing and evaluating a model, and answers the two questions you keep asking along the way:
+
+- **What do I do next?**
+- **Which code do I use for it?**
 
 ## The life cycle
 
-```mermaid
-flowchart LR
-    A[1. Business<br/>requirements] --> B[2. Data<br/>acquisition]
-    B --> C[3. Data<br/>preparation]
-    C --> D[4. EDA]
-    D --> E[5. Modelling and<br/>evaluation]
-    E --> F[6. Communicate<br/>results]
-    F --> G[7. Deploy]
-    G --> H[8. Real-world<br/>testing]
-    H --> I[9. Business<br/>buy-in]
-    I --> J[10. Operations]
-    J --> K[11. Optimisation]
-    K -.-> E
-```
+<p align="center">
+  <img src="docs/images/lifecycle.png" alt="The 11 stages of the machine learning life cycle" width="560">
+</p>
 
-| Stage | What it means |
-|---|---|
-| 1. Understand business requirements | Define the problem and what success looks like |
-| 2. Data acquisition | Pull data from files, SQL databases, Spark, Hadoop or the web |
-| 3. Data preparation | Clean and preprocess the data |
-| 4. Exploratory data analysis | Plot the data, test hypotheses, slice and dice |
-| 5. Modelling, evaluation and interpretation | Build models and check how well they work |
-| 6. Communicate results | A short summary of findings and how to use the model |
-| 7. Deployment | Put the model into production |
-| 8. Real-world testing | A/B test the model with real users |
-| 9. Customer and business buy-in | Make sure stakeholders understand and support it |
-| 10. Operations | Monitor, retrain and handle failures |
-| 11. Optimisation | Add data, add features, improve the code |
+| # | Stage | What it means | Guide |
+|:-:|---|---|:-:|
+| 1 | Understand business requirements | Define the problem and what success looks like | [Read](1st-Understand%20Business%20Requirements/readme.md) |
+| 2 | Data acquisition | Pull data from files, SQL databases, Spark or the web | [6 notebooks](#2-data-acquisition) |
+| 3 | Data preparation | Clean the data and understand its shape | [1 notebook](#3-data-preparation) |
+| 4 | Exploratory data analysis | Plot the data, test ideas, slice and dice | [First steps](SML-models/1st-step.ipynb) |
+| 5 | Modelling and evaluation | Build models and check how well they work | [6 notebooks](#5-modelling-and-evaluation) |
+| 6 | Communicate results | Explain the findings and how to use the model | Coming next |
+| 7 | Deployment | Put the model into production | Coming next |
+| 8 | Real-world testing | A/B test the model with real users | Coming next |
+| 9 | Business buy-in | Make sure stakeholders understand and support it | Coming next |
+| 10 | Operations | Monitor, retrain and handle failures | Coming next |
+| 11 | Optimisation | Add data and features, improve the code | Coming next |
 
-## What's inside
+## Which model should I use?
+
+<p align="center">
+  <img src="docs/images/model_gallery.png" alt="How each model fits data: linear, polynomial and logistic regression, Naive Bayes, decision tree and SVM" width="100%">
+</p>
+
+| If your problem looks like this | Start with | Notebook |
+|---|---|---|
+| Predict a number, and the relationship is roughly a straight line | **Linear regression** | [Open](SML-models/basic%20regression/Model-1--linear-polynomial-logistic_regression%20_.ipynb) |
+| Predict a number, but the data curves | **Polynomial regression** | [Open](SML-models/basic%20regression/Model-1--linear-polynomial-logistic_regression%20_.ipynb) |
+| Yes or no answer (spam or not, pass or fail) | **Logistic regression** | [Open](SML-models/basic%20regression/Model-1--linear-polynomial-logistic_regression%20_.ipynb) |
+| Text classification, large data, mostly independent features | **Naive Bayes** | [Open](SML-models/NaiveBayes/Model-2-Naive%20Bayes.ipynb) |
+| Non-linear data, mixed data types, and you need to explain the model | **Decision tree** | [Open](SML-models/Decision-Trees/Model-3-Decision%20-Trees.ipynb) |
+| Complex boundaries, or many features compared with samples | **Support vector machine** | [Open](SML-models/Support-vector-Machine/SMS(classifier%20and%20SVR).ipynb) |
+
+Then measure it with the right metric: [evaluation metrics for regression and classification](Model-Evaluation_Matrix_for_both_regression_and_classification.ipynb).
+
+<sub>The charts above are illustrations made with small sample datasets, to show how each model draws its line or boundary.</sub>
+
+## All notebooks
 
 ### Start here
 | Notebook | Covers |
@@ -59,7 +82,7 @@ flowchart LR
 ### 1. Understand business requirements
 | Guide | Covers |
 |---|---|
-| [Business requirements](1st-Understand%20Business%20Requirements/readme.md) | Talking to stakeholders, framing a business problem as a data science problem, constraints, success measures |
+| [Business requirements](1st-Understand%20Business%20Requirements/readme.md) | Talking to stakeholders, turning a business problem into a data science problem, constraints, how success is measured |
 
 ### 2. Data acquisition
 | Notebook | Covers |
@@ -72,9 +95,13 @@ flowchart LR
 | [Web scraping with Selenium](2nd-Data%20Acquisition/selenium_basics.ipynb) | Opening pages, finding elements, reading table rows |
 
 ### 3. Data preparation
+<p align="center">
+  <img src="docs/images/distributions.png" alt="Normal, right-skewed, uniform and bimodal distributions" width="100%">
+</p>
+
 | Notebook | Covers |
 |---|---|
-| [Data distributions](Data%20Preparation/About%20data-distributions.ipynb) | Normal, skewed, uniform and bimodal data, with plots and where each shows up |
+| [Data distributions](Data%20Preparation/About%20data-distributions.ipynb) | Normal, skewed, uniform and bimodal data, how to spot each and where they show up |
 
 ### 5. Modelling and evaluation
 | Notebook | Covers |
@@ -86,7 +113,7 @@ flowchart LR
 | [Support vector machines](SML-models/Support-vector-Machine/SMS(classifier%20and%20SVR).ipynb) | SVC and SVR, kernels, preprocessing, grid search for tuning |
 | [Evaluation metrics](Model-Evaluation_Matrix_for_both_regression_and_classification.ipynb) | Accuracy, precision, recall, F1, ROC-AUC, confusion matrix, MAE, MSE, RMSE, R² |
 
-## How to use it
+## Get started
 
 ```bash
 git clone https://github.com/Shiv162003/Everything_about_ml-.git
@@ -95,8 +122,15 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```
 
-Open the notebook for the step you are on and copy the snippet you need. The Spark, SQL and Selenium notebooks need `pyspark`, `sqlalchemy` and `selenium` as well.
+Open the notebook for the stage you are on and copy the snippet you need. The Spark, SQL, PDF and Selenium notebooks also need `pyspark`, `sqlalchemy`, `pymupdf` and `selenium`.
+
+## What's next
+
+- [ ] Stage 6: communicating results to non-technical people
+- [ ] Stage 7: deploying a model as an API or a Streamlit app
+- [ ] Stages 8 to 11: A/B testing, monitoring, retraining and optimisation
+- [ ] More models: random forests, gradient boosting, k-means clustering
 
 ## Contributing
 
-Found a mistake or want to add a topic? Open an issue or a pull request.
+Found a mistake, or want to add a topic? Open an issue or a pull request. If this guide helped you, a star helps other learners find it.
